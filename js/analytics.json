@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T09:23:13.035Z",
+  "updated": "2026-12-05T05:15:04.183Z",
   "period": {
-    "start": "2026-11-04",
-    "end": "2026-12-04"
+    "start": "2026-11-05",
+    "end": "2026-12-05"
   },
-  "totalHits": 97,
+  "totalHits": 96,
   "downloads": 0,
   "pdfDownloads": [],
   "hits": [],
@@ -42,10 +42,6 @@
       "count": 2
     },
     {
-      "name": "السعودية",
-      "count": 2
-    },
-    {
       "name": "كندا",
       "count": 1
     },
@@ -58,6 +54,10 @@
       "count": 1
     },
     {
+      "name": "السعودية",
+      "count": 1
+    },
+    {
       "name": "سوريا",
       "count": 1
     }
@@ -66,7 +66,7 @@
   "browsers": [
     {
       "name": "Safari",
-      "count": 69
+      "count": 68
     },
     {
       "name": "Chrome",
@@ -76,7 +76,7 @@
   "systems": [
     {
       "name": "iOS",
-      "count": 69
+      "count": 68
     },
     {
       "name": "Android",
@@ -98,7 +98,7 @@
   "refs": [
     {
       "name": "Google",
-      "count": 28
+      "count": 27
     },
     {
       "name": "chatgpt.com",
@@ -112,7 +112,7 @@
     },
     {
       "name": "Arabic",
-      "count": 21
+      "count": 20
     },
     {
       "name": "French",
@@ -154,10 +154,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-05",
-      "hits": 5
-    },
     {
       "date": "2026-09-06",
       "hits": 3
@@ -512,6 +508,10 @@
     },
     {
       "date": "2026-12-03",
+      "hits": 0
+    },
+    {
+      "date": "2026-12-04",
       "hits": 0
     }
   ]
