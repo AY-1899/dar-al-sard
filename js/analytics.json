@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T12:04:49.802Z",
+  "updated": "2026-12-12T04:47:24.251Z",
   "period": {
-    "start": "2026-11-10",
-    "end": "2026-12-10"
+    "start": "2026-11-12",
+    "end": "2026-12-12"
   },
   "totalHits": 87,
   "downloads": 0,
@@ -15,7 +15,7 @@
     },
     {
       "name": "العراق",
-      "count": 9
+      "count": 10
     },
     {
       "name": "الإمارات",
@@ -26,6 +26,10 @@
       "count": 6
     },
     {
+      "name": "مصر",
+      "count": 3
+    },
+    {
       "name": "المملكة المتحدة",
       "count": 3
     },
@@ -34,23 +38,11 @@
       "count": 2
     },
     {
-      "name": "مصر",
-      "count": 2
-    },
-    {
       "name": "المغرب",
       "count": 2
     },
     {
-      "name": "ألمانيا",
-      "count": 1
-    },
-    {
-      "name": "لبنان",
-      "count": 1
-    },
-    {
-      "name": "عُمان",
+      "name": "فلسطين",
       "count": 1
     },
     {
@@ -66,29 +58,29 @@
   "browsers": [
     {
       "name": "Safari",
-      "count": 67
+      "count": 66
     },
     {
       "name": "Chrome",
-      "count": 20
+      "count": 21
     }
   ],
   "systems": [
     {
       "name": "iOS",
-      "count": 66
+      "count": 65
     },
     {
       "name": "Android",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Windows",
-      "count": 5
+      "count": 6
     },
     {
       "name": "macOS",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Linux",
@@ -98,21 +90,17 @@
   "refs": [
     {
       "name": "Google",
-      "count": 24
-    },
-    {
-      "name": "chatgpt.com",
-      "count": 1
+      "count": 25
     }
   ],
   "languages": [
     {
       "name": "English",
-      "count": 72
+      "count": 74
     },
     {
       "name": "Arabic",
-      "count": 9
+      "count": 6
     },
     {
       "name": "French",
@@ -120,6 +108,10 @@
     },
     {
       "name": "(unknown)",
+      "count": 1
+    },
+    {
+      "name": "Hebrew",
       "count": 1
     }
   ],
@@ -154,14 +146,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-11",
-      "hits": 1
-    },
-    {
-      "date": "2026-09-12",
-      "hits": 3
-    },
     {
       "date": "2026-09-13",
       "hits": 3
@@ -513,6 +497,14 @@
     {
       "date": "2026-12-09",
       "hits": 0
+    },
+    {
+      "date": "2026-12-10",
+      "hits": 3
+    },
+    {
+      "date": "2026-12-11",
+      "hits": 3
     }
   ]
 }
