@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12T04:47:24.251Z",
+  "updated": "2026-12-13T10:50:42.340Z",
   "period": {
-    "start": "2026-11-12",
-    "end": "2026-12-12"
+    "start": "2026-11-13",
+    "end": "2026-12-13"
   },
-  "totalHits": 87,
+  "totalHits": 82,
   "downloads": 0,
   "pdfDownloads": [],
   "hits": [],
@@ -15,7 +15,7 @@
     },
     {
       "name": "العراق",
-      "count": 10
+      "count": 8
     },
     {
       "name": "الإمارات",
@@ -23,7 +23,7 @@
     },
     {
       "name": "الجزائر",
-      "count": 6
+      "count": 4
     },
     {
       "name": "مصر",
@@ -38,11 +38,11 @@
       "count": 2
     },
     {
-      "name": "المغرب",
-      "count": 2
+      "name": "فلسطين",
+      "count": 1
     },
     {
-      "name": "فلسطين",
+      "name": "المغرب",
       "count": 1
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "name": "Chrome",
-      "count": 21
+      "count": 16
     }
   ],
   "systems": [
@@ -72,11 +72,11 @@
     },
     {
       "name": "Android",
-      "count": 11
+      "count": 7
     },
     {
       "name": "Windows",
-      "count": 6
+      "count": 5
     },
     {
       "name": "macOS",
@@ -90,13 +90,13 @@
   "refs": [
     {
       "name": "Google",
-      "count": 25
+      "count": 21
     }
   ],
   "languages": [
     {
       "name": "English",
-      "count": 74
+      "count": 72
     },
     {
       "name": "Arabic",
@@ -104,7 +104,7 @@
     },
     {
       "name": "French",
-      "count": 5
+      "count": 2
     },
     {
       "name": "(unknown)",
@@ -146,10 +146,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-13",
-      "hits": 3
-    },
     {
       "date": "2026-09-14",
       "hits": 1
@@ -505,6 +501,10 @@
     {
       "date": "2026-12-11",
       "hits": 3
+    },
+    {
+      "date": "2026-12-12",
+      "hits": 0
     }
   ]
 }
