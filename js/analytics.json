@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T10:50:42.340Z",
+  "updated": "2026-12-14T23:55:08.408Z",
   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-13"
+    "start": "2026-11-14",
+    "end": "2026-12-14"
   },
   "totalHits": 82,
   "downloads": 0,
@@ -15,7 +15,7 @@
     },
     {
       "name": "العراق",
-      "count": 8
+      "count": 9
     },
     {
       "name": "الإمارات",
@@ -23,7 +23,7 @@
     },
     {
       "name": "الجزائر",
-      "count": 4
+      "count": 3
     },
     {
       "name": "مصر",
@@ -96,18 +96,18 @@
   "languages": [
     {
       "name": "English",
-      "count": 72
+      "count": 70
     },
     {
       "name": "Arabic",
-      "count": 6
-    },
-    {
-      "name": "French",
-      "count": 2
+      "count": 9
     },
     {
       "name": "(unknown)",
+      "count": 1
+    },
+    {
+      "name": "French",
       "count": 1
     },
     {
@@ -146,10 +146,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-14",
-      "hits": 1
-    },
     {
       "date": "2026-09-15",
       "hits": 1
@@ -505,6 +501,10 @@
     {
       "date": "2026-12-12",
       "hits": 0
+    },
+    {
+      "date": "2026-12-13",
+      "hits": 3
     }
   ]
 }
