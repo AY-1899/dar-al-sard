@@ -1,12 +1,17 @@
 {
-  "updated": "2026-12-26T03:51:35.352Z",
+  "updated": "2026-12-26T12:07:46.620Z",
   "period": {
     "start": "2026-11-26",
     "end": "2026-12-26"
   },
-  "totalHits": 83,
-  "downloads": 0,
-  "pdfDownloads": [],
+  "totalHits": 86,
+  "downloads": 1,
+  "pdfDownloads": [
+    {
+      "title": "كشكول الربيعي",
+      "count": 1
+    }
+  ],
   "hits": [],
   "locations": [
     {
@@ -15,7 +20,7 @@
     },
     {
       "name": "العراق",
-      "count": 12
+      "count": 14
     },
     {
       "name": "المملكة المتحدة",
@@ -50,6 +55,10 @@
       "count": 1
     },
     {
+      "name": "مولدوفا",
+      "count": 1
+    },
+    {
       "name": "سوريا",
       "count": 1
     }
@@ -62,7 +71,7 @@
     },
     {
       "name": "Chrome",
-      "count": 17
+      "count": 20
     }
   ],
   "systems": [
@@ -72,11 +81,11 @@
     },
     {
       "name": "Android",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Windows",
-      "count": 5
+      "count": 6
     },
     {
       "name": "macOS",
@@ -91,16 +100,24 @@
     {
       "name": "facebook.com",
       "count": 1
+    },
+    {
+      "name": "chatgpt.com",
+      "count": 1
+    },
+    {
+      "name": "scriblihelp.com",
+      "count": 1
     }
   ],
   "languages": [
     {
       "name": "English",
-      "count": 71
+      "count": 72
     },
     {
       "name": "Arabic",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Persian",
