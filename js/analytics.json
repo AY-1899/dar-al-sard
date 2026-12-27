@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T12:07:46.620Z",
+  "updated": "2026-12-27T03:28:32.866Z",
   "period": {
-    "start": "2026-11-26",
-    "end": "2026-12-26"
+    "start": "2026-11-27",
+    "end": "2026-12-27"
   },
-  "totalHits": 86,
+  "totalHits": 79,
   "downloads": 1,
   "pdfDownloads": [
     {
@@ -16,7 +16,7 @@
   "locations": [
     {
       "name": "الولايات المتحدة",
-      "count": 55
+      "count": 49
     },
     {
       "name": "العراق",
@@ -31,15 +31,15 @@
       "count": 3
     },
     {
-      "name": "مصر",
-      "count": 2
-    },
-    {
-      "name": "السعودية",
-      "count": 2
-    },
-    {
       "name": "كندا",
+      "count": 1
+    },
+    {
+      "name": "الجزائر",
+      "count": 1
+    },
+    {
+      "name": "مصر",
       "count": 1
     },
     {
@@ -59,6 +59,10 @@
       "count": 1
     },
     {
+      "name": "السعودية",
+      "count": 1
+    },
+    {
       "name": "سوريا",
       "count": 1
     }
@@ -67,17 +71,17 @@
   "browsers": [
     {
       "name": "Safari",
-      "count": 66
+      "count": 60
     },
     {
       "name": "Chrome",
-      "count": 20
+      "count": 19
     }
   ],
   "systems": [
     {
       "name": "iOS",
-      "count": 65
+      "count": 59
     },
     {
       "name": "Android",
@@ -89,13 +93,13 @@
     },
     {
       "name": "macOS",
-      "count": 3
+      "count": 2
     }
   ],
   "refs": [
     {
       "name": "Google",
-      "count": 21
+      "count": 19
     },
     {
       "name": "facebook.com",
@@ -113,18 +117,18 @@
   "languages": [
     {
       "name": "English",
-      "count": 72
+      "count": 64
     },
     {
       "name": "Arabic",
       "count": 11
     },
     {
-      "name": "Persian",
-      "count": 1
+      "name": "French",
+      "count": 2
     },
     {
-      "name": "French",
+      "name": "Persian",
       "count": 1
     },
     {
@@ -163,10 +167,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-27",
-      "hits": 2
-    },
     {
       "date": "2026-09-28",
       "hits": 2
@@ -522,6 +522,10 @@
     {
       "date": "2026-12-25",
       "hits": 2
+    },
+    {
+      "date": "2026-12-26",
+      "hits": 4
     }
   ]
 }
