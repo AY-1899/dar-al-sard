@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T23:05:49.211Z",
+  "updated": "2026-12-31T13:40:45.856Z",
   "period": {
-    "start": "2026-11-30",
-    "end": "2026-12-30"
+    "start": "2026-12-01",
+    "end": "2026-12-31"
   },
-  "totalHits": 82,
+  "totalHits": 81,
   "downloads": 1,
   "pdfDownloads": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "العراق",
-      "count": 20
+      "count": 19
     },
     {
       "name": "المملكة المتحدة",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Chrome",
-      "count": 22
+      "count": 21
     }
   ],
   "systems": [
@@ -85,7 +85,7 @@
     },
     {
       "name": "Android",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Windows",
@@ -99,7 +99,7 @@
   "refs": [
     {
       "name": "Google",
-      "count": 28
+      "count": 27
     },
     {
       "name": "facebook.com",
@@ -121,7 +121,7 @@
     },
     {
       "name": "Arabic",
-      "count": 17
+      "count": 16
     },
     {
       "name": "French",
@@ -167,10 +167,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-10-01",
-      "hits": 0
-    },
     {
       "date": "2026-10-02",
       "hits": 0
@@ -526,6 +522,10 @@
     {
       "date": "2026-12-29",
       "hits": 8
+    },
+    {
+      "date": "2026-12-30",
+      "hits": 6
     }
   ]
 }
